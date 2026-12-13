@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"fx_select",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.4889796,
+  "exportDir":"",
+  "name":"fx_select",
+  "parent":{
+    "name":"Lava",
+    "path":"Lava.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"fx_select.mp3",
+  "volume":1.0,
+}

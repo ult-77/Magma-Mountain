@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"fx_jump",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.7528798,
+  "exportDir":"",
+  "name":"fx_jump",
+  "parent":{
+    "name":"Lava",
+    "path":"Lava.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"fx_jump.wav",
+  "volume":1.0,
+}
